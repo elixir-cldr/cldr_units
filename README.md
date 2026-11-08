@@ -13,7 +13,7 @@
 
 ## Installation
 
-Note that `:ex_cldr_units` requires Elixir 1.6 or later.
+Note that `:ex_cldr_units` requires Elixir 1.12 or later.
 
 Add `ex_cldr_units` as a dependency to your `mix` project:
 
